@@ -29,6 +29,7 @@ A curated collection of useful, modern, and free developer tools to improve prod
 - [Netlify](https://www.netlify.com/) – Free web deployment & hosting.
 - [Render](https://render.com/) – Cloud platform to host anything.
 - [Cronitor](https://cronitor.io/) – Cron job monitoring and uptime checks.
+- [DevBox Tools](https://devbox.tools/) – Free browser-based toolbox with 58+ dev/SEO utilities.
 
 ---
 
