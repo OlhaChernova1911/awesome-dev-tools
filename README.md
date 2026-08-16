@@ -17,6 +17,7 @@ A curated collection of useful, modern, and free developer tools to improve prod
 - [CodePen](https://codepen.io/) – Online code editor.
 - [StackBlitz](https://stackblitz.com/) – Full-stack web IDE in the browser.
 - [Can I Use](https://caniuse.com/) – Browser support tables.
+- [Agent QA](https://github.com/vostride/agent-qa) – Source-available QA agent, CLI, and MCP server for natural-language web and mobile tests; separately configured providers may charge.
 
 ### 🛠️ API & Backend
 
