@@ -20,6 +20,7 @@ A curated collection of useful, modern, and free developer tools to improve prod
 
 ### 🛠️ API & Backend
 
+- [BestJSON](https://bestjson.com/) – Format, validate, repair, and compare JSON locally in the browser.
 - [Postman](https://postman.com/) – API testing platform.
 - [RapidAPI](https://rapidapi.com/) – API marketplace and testing.
 - [Public APIs](https://publicapis.dev/) – Free and public APIs for dev projects.
